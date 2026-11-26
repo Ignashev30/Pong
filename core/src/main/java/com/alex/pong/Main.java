@@ -164,7 +164,7 @@ public class Main extends ApplicationAdapter {
         font.draw(batch, PRESS_SPACE, (Gdx.graphics.getWidth()/2) - (textWidth/2), Gdx.graphics.getHeight()*0.15f);
         batch.end();
         if (Gdx.input.isKeyJustPressed(Input.Keys.SPACE)) {
-            lifes = 3;
+            lifes = 1;
             scoreNum = 0;
             resetGame();
             gameOver = false;
